@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#251b19" />
+  <meta name="description" content="Pizzaria Italiana — pizzas artesanais, ingredientes selecionados e momentos especiais." />
+  <title>Pizzaria Italiana | Sabor que reúne</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#inicio" aria-label="Pizzaria Italiana, início">
+      <span class="brand-mark"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="flame" aria-hidden="true" class="lucide lucide-flame">
+  <path d="M12 3q1 4 4 6.5t3 5.5a1 1 0 0 1-14 0 5 5 0 0 1 1-3 1 1 0 0 0 5 0c0-2-1.5-3-1.5-5q0-2 2.5-4"></path>
+</svg></span><span><b>Pizzaria Italiana</b><small>Artesanal & especial</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+    <nav class="nav">
+      <a href="#inicio">Início</a><a href="#cardapio">Cardápio</a><a href="#sobre">Sobre nós</a><a href="#promocoes">Promoções</a><a href="#contato">Contato</a>
+    </nav>
+    <a class="top-cta" href="#pedido">Peça agora <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-shade"></div>
+      <div class="hero-inner">
+        <p class="eyebrow light">— SABOR FEITO COM CARINHO</p>
+        <h1>Uma pizza de<br>verdade muda a sua<br>noite.</h1>
+        <p class="hero-copy">Ingredientes selecionados, massa artesanal e sabor que<br class="desktop"> transforma qualquer momento em uma ocasião especial.</p>
+        <div class="hero-actions"><a class="btn primary" href="#cardapio">Ver nosso cardápio <span>↗</span></a><a class="btn outline-light" href="#sobre">Fazer meu pedido<span>↗</span></a></div>
+        <p><span style="color:#c6a36a;">—</span> Feita para compartilhar bons momentos</p>
+      </div>
+      <div class="hero-foot"><div><b>Massa artesanal</b><span style="color:#c6a36a;">　✦　</span><b>Ingredientes selecionados</b><span style="color:#c6a36a;">　✦　</span><b>Momentos especiais</b></div></div>
+    </section>
+
+    <section class="menu-section section-pad" id="cardapio">
+      <div class="container">
+        <p class="eyebrow">— NOSSO CARDÁPIO</p>
+        <h2>Encontre seu próximo sabor favorito.</h2>
+        <p class="section-intro">De clássicos a combinações especiais, explore as opções e escolha<br class="desktop"> sua próxima experiência com a gente.</p>
+        <div class="filters" role="group" aria-label="Filtrar cardápio">
+          <button class="filter active" data-filter="all">Todas</button><button class="filter" data-filter="tradicional">◈ Tradicionais</button><button class="filter" data-filter="especiais">◈ Especiais</button><button class="filter" data-filter="doces">◈ Doces</button><button class="filter" data-filter="bebidas">◈ Bebidas</button>
+        </div>
+        <div class="menu-grid">
+          <article class="food-card" data-category="tradicional"><img src="assets/margherita.jpg" alt="Pizza Margherita"><div class="food-info"><p class="tag">PIZZA TRADICIONAL</p><h3>Margherita</h3><p>Massa de fermentação natural, molho de tomate e manjericão fresco.</p><div class="food-bottom"><span>Peça a partir de R$ 79,99</span><button class="order-btn" data-item="Margherita">Pedir　↗</button></div></div></article>
+          <article class="food-card" data-category="tradicional"><img src="assets/calabresa.jpg" alt="Pizza Calabresa"><div class="food-info"><p class="tag">PIZZA TRADICIONAL</p><h3>Calabresa</h3><p>Muçarela, calabresa artesanal, cebola e um toque de orégano.</p><div class="food-bottom"><span>Peça a partir de R$ 69,99</span><button class="order-btn" data-item="Calabresa">Pedir　↗</button></div></div></article>
+          <article class="food-card" data-category="especiais"><img src="assets/tomate.jpg" alt="Pizza Tomate e Manjericão"><div class="food-info"><p class="tag">PIZZA ESPECIAL</p><h3>Tomate &amp; Manjericão</h3><p>Muçarela, tomate fresco, manjericão e azeite especial.</p><div class="food-bottom"><span>Peça a partir de R$ 75,99</span><button class="order-btn" data-item="Tomate e Manjericão">Pedir　↗</button></div></div></article>
+          <article class="food-card" data-category="especiais"><img src="assets/burrata.jpg" alt="Pizza Burrata e Rúcula"><div class="food-info"><p class="tag">PIZZA PREMIUM</p><h3>Burrata &amp; Rúcula</h3><p>Uma combinação leve e sofisticada, finalizada com folhas frescas.</p><div class="food-bottom"><span>Peça a partir de R$ 89,99</span><button class="order-btn" data-item="Burrata e Rúcula">Pedir　↗</button></div></div></article>
+          <article class="food-card" data-category="doces"><img src="assets/chocolate.jpg" alt="Pizza doce de chocolate"><div class="food-info"><p class="tag">PIZZA DOCE</p><h3>Chocolate</h3><p>Chocolate cremoso sobre nossa massa artesanal, na medida certa.</p><div class="food-bottom"><span>Peça a partir de R$ 69,99</span><button class="order-btn" data-item="Chocolate">Pedir　↗</button></div></div></article>
+          <article class="food-card" data-category="bebidas"><img src="assets/refrigerante.jpg" alt="Bebida gelada"><div class="food-info"><p class="tag">BEBIDAS</p><h3>Refrigerante</h3><p>Para acompanhar sua pizza e deixar o momento ainda melhor.</p><div class="food-bottom"><span>Peça a partir de R$ 9,99</span><button class="order-btn" data-item="Refrigerante">Pedir　↗</button></div></div></article>
+        </div>
+        <p class="fineprint">* Imagens ilustrativas. Consulte sabores disponíveis e condições pelo WhatsApp.</p>
+      </div>
+    </section>
+
+    <section class="promos section-pad" id="promocoes"><div class="container">
+      <p class="eyebrow gold">— OPORTUNIDADES PARA COMPARTILHAR</p><h2>Promoções para reunir todo mundo.</h2>
+      <p class="section-intro">Experiências pensadas para seus encontros. Peça pelo combo ideal<br class="desktop"> e aproveite.</p>
+      <div class="promo-grid">
+        <article class="promo-card"><img src="assets/promo-pizza.jpg" alt="Pizza e bebida"><div><p class="tag gold">COMBO ESPECIAL</p><h3>Pizza + bebida</h3><p>O sabor que você ama acompanhado de uma bebida geladinha.</p><a href="#pedido">Peça essa promoção　↗</a></div></article>
+        <article class="promo-card"><img src="assets/promo-family.jpg" alt="Combo família de pizzas"><div><p class="tag gold">PARA COMPARTILHAR</p><h3>Combo família</h3><p>Mais pizza, mais momentos e todo mundo reunido à mesa.</p><a href="#pedido">Quero essa promoção　↗</a></div></article>
+      </div>
+      <p class="fineprint muted">Consulte disponibilidade, sabores e condições das promoções.</p>
+    </div></section>
+
+    <section class="story section-pad" id="sobre"><div class="container story-layout">
+      <div class="story-photo"><img src="assets/pizzaiolo.jpg" alt="Pizzaiolo preparando massa artesanal"><span class="photo-note">FEITO À MÃO, COM PAIXÃO</span></div>
+      <div class="story-copy"><p class="eyebrow">— NOSSA HISTÓRIA</p><h2>Mais do que pizza.<br>Uma experiência.</h2><p>Acreditamos que pizza boa tem ingredientes de qualidade, preparo cuidadoso e aquele toque especial que transforma qualquer refeição em um momento inesquecível.</p><p>É por isso que cada detalhe importa: da escolha dos ingredientes à massa preparada com carinho, tudo é pensado para você aproveitar cada pedaço.</p><p class="signature">Bom sabor. Boa companhia.</p></div>
+    </div></section>
+
+    <section class="values section-pad"><div class="container"><p class="eyebrow">— O QUE NOS MOVE</p><h2>Cuidado em cada detalhe.</h2><p class="section-intro">Nossa forma de fazer pizza começa muito antes do primeiro pedaço.</p>
+      <div class="value-grid">
+        <article><span>✿</span><h3>Massa artesanal</h3><p>Fermentação natural e preparo cuidadoso todos os dias.</p></article>
+        <article><span>◉</span><h3>Ingredientes selecionados</h3><p>Escolhemos cada ingrediente pensando em qualidade.</p></article>
+        <article><span>♧</span><h3>Preparação cuidadosa</h3><p>Cada pizza recebe atenção em cada etapa.</p></article>
+        <article><span>♨</span><h3>Entrega prática</h3><p>Seu pedido chega com praticidade e carinho.</p></article>
+        <article><span>♡</span><h3>Qualidade em cada pedido</h3><p>O mesmo cuidado em cada pizza que sai da nossa cozinha.</p></article>
+      </div>
+    </div></section>
+
+    <section class="steps section-pad" id="pedido"><div class="container"><p class="eyebrow">— SIMPLES ASSIM</p><h2>Sua próxima pizza está a três passos.</h2>
+      <div class="steps-grid"><article><b>01</b><h3>Escolha sua pizza</h3><p>Explore nosso cardápio e encontre seu sabor favorito.</p></article><article><b>02</b><h3>Clique em pedir</h3><p>Fale com a nossa equipe e informe seu pedido.</p></article><article><b>03</b><h3>Finalize pelo WhatsApp</h3><p>Confirme os detalhes e aguarde sua pizza chegar.</p></article></div>
+      <div class="order-banner"><div><h3>Pronto para escolher?</h3><p>Estamos esperando seu pedido e ansiosos para fazer parte da sua noite.</p></div><a class="btn white" href="#" data-whatsapp>Fazer pedido pelo WhatsApp　↗</a></div>
+    </div></section>
+
+    <section class="contact section-pad" id="contato"><div class="container contact-layout"><div><p class="eyebrow">— FALE COM A GENTE</p><h2>A mesa está posta.<br>Vamos conversar?</h2><p class="section-intro">Consulte todos os detalhes de contato e encontre o melhor jeito de falar com nós.</p>
+      <ul class="contact-list"><li><span>◉</span><div><b>WhatsApp</b><small>Faça seu pedido e tire dúvidas</small></div></li><li><span>⌖</span><div><b>Endereço</b><small>Venha fazer uma visita</small></div></li><li><span>◷</span><div><b>Horário de funcionamento</b><small>Confira nossos horários</small></div></li><li><span>◎</span><div><b>Instagram</b><small>Acompanhe nossas novidades</small></div></li></ul>
+      <div class="contact-actions"><a class="btn primary" href="#" data-whatsapp>Converse no WhatsApp</a><a class="btn outline-dark" href="https://www.google.com/maps" target="_blank" rel="noreferrer">Ver localização</a><a class="btn outline-dark" href="https://www.instagram.com/_viniciusnk/" target="_blank" rel="noreferrer">Instagram</a></div>
+    </div><div class="map-card"><div class="map-overlay"><span class="pin">⌖</span><h3>Venha nos<br>encontrar</h3><p>Localização e endereço: entre em contato para receber as informações.</p><a class="btn primary" href="https://www.google.com/maps" target="_blank" rel="noreferrer">Abrir Google Maps　↗</a></div></div></div></section>
+  </main>
+
+  <footer class="footer"><div class="container footer-grid"><div class="footer-brand"><a class="brand" href="#inicio"><span class="brand-mark">✺</span><span><b>Pizzaria Italiana</b><small>TRADIÇÃO • SABOR • FAMÍLIA</small></span></a><p>Pizza preparada com carinho, ingredientes selecionados e momentos especiais para compartilhar.</p></div><div><h4>NAVEGUE</h4><a href="#inicio">Início</a><a href="#cardapio">Cardápio</a><a href="#sobre">Sobre nós</a><a href="#promocoes">Promoções</a></div><div><h4>CONTATO</h4><a href="#" data-whatsapp>WhatsApp</a><a href="#contato">Endereço</a><a href="https://www.instagram.com">Instagram</a></div><div><h4>FUNCIONAMENTO</h4><p>Confira nossos horários<br>e disponibilidade pelo WhatsApp.</p></div></div><div class="copyright">© 2026 Pizzaria Italiana. Todos os direitos reservados.</div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
